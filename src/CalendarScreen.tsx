@@ -21,7 +21,7 @@
  */
 
 import { CalendarDays, Check, ChevronLeft, ChevronRight, List } from 'lucide-react';
-import { HubPageHeader } from './HubPageHeader';
+import { usePedigreeHostUi } from '@askkim/pedigree-host/ui';
 import { VIEWS, type CalendarScreenProps } from './calendarScreen/shared';
 import { useCalendarScreen } from './calendarScreen/useCalendarScreen';
 import { CalendarAgenda } from './calendarScreen/CalendarAgenda';
@@ -29,6 +29,7 @@ import { CalendarDayPanel } from './calendarScreen/CalendarDayPanel';
 import { CalendarMonthGrid } from './calendarScreen/CalendarMonthGrid';
 
 export function CalendarScreen(props: CalendarScreenProps) {
+  const { HubPageHeader } = usePedigreeHostUi();
   const s = useCalendarScreen(props);
 
   return (
