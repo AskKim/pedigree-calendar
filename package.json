@@ -1,6 +1,6 @@
 {
   "name": "@askkim/pedigree-calendar",
-  "version": "0.1.0-alpha.2",
+  "version": "0.1.0-alpha.3",
   "private": false,
   "description": "Calendar month grid, day panel, multi-species agenda, and calendar export builders plugin for The Free Pedigree Project.",
   "license": "AGPL-3.0-or-later",
@@ -29,6 +29,10 @@
     "./calendarExport": {
       "types": "./src/calendarExport.ts",
       "import": "./src/calendarExport.ts"
+    },
+    "./CalendarScreen": {
+      "types": "./src/CalendarScreen.tsx",
+      "import": "./src/CalendarScreen.tsx"
     }
   },
   "files": [
